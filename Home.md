@@ -16,4 +16,4 @@ In this step-by-step tutorial, you will:
 * Stream data from the Electron to a web service using Webhooks
 * Build a map dashboard that you can access from your browser
 
-[**Part 1**: Equipment >>](Part-1.-Equipment)
+[Part 1: Equipment >>](Part-1.-Equipment)
