@@ -7,4 +7,4 @@ Here is a list of all the equipment that we will be using in this tutorial with 
 - **Female-Female Tie Lines**
     (https://www.adafruit.com/products/266)
 
-[<< Introduction](Home) - [**Part 2**: Setting up the Electron >>](Part-2.-Setting-up-the-Electron)
+[<< Introduction](Home) - [Part 2: Setting up the Electron >>](Part-2.-Setting-up-the-Electron)
