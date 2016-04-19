@@ -11,4 +11,9 @@ In this project, I'll go over how to setup your Particle Electron, attach a GPS 
     Practicality: Extreme. A portable streaming GPS is always useful.
 
 In this step-by-step tutorial, you will:
-* 
+* Setup your Electron and connect it to the Cloud
+* Attach and read from the GPS
+* Stream data from the Electron to a web service using Webhooks
+* Build a map dashboard that you can access from your browser
+
+[**Part 1**: Equipment >>](Part-1.-Equipment)
