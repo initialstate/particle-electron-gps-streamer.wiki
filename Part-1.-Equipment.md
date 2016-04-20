@@ -1,3 +1,5 @@
+![particleelectronsupplies](https://cloud.githubusercontent.com/assets/10930201/14683462/6578cd02-06f0-11e6-9891-30c88a7e6414.JPG)
+
 Here is a list of all the equipment that we will be using in this tutorial with links to where you can purchase each item. There's not much! The Particle Electron kit includes everything you need to use it - even pre-soldered headers!
 
 - **Particle Electron 3G Kit**
