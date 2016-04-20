@@ -20,9 +20,9 @@ You should now be taken to the Particle dashboard, where you will be asked to se
 
 This is worth talking about a little because 1. This is one of the cheapest data plans I've ever seen and 2. This is designed for tiny IoT devices sending tiny data packets.
 
-First off, let me reiterate "cheap". I went into AT&T to get a SIM card for another project and not only would they only sell me a 30 GB plan (which is way more data than I could _ever_ use with an IoT device), the 30 GB expired in a month *and cost me $60*. You read that right. $60 for data _that would expire_.
+First off, let me reiterate "cheap". I went into AT&T to get a SIM card for another project and not only would they only sell me a 30 GB plan (which is way more data than I could _ever_ use with an IoT device), the 30 GB expired in a month **and cost me $60**. You read that right. $60 for data _that would expire_.
 
-*_Particle's data plan costs $2.99/month for a base 1 MB_*. And for each extra MB, it's only $0.99.
+**_Particle's data plan costs $2.99/month for a base 1 MB_**. And for each extra MB, it's only $0.99.
 
 1 MB may not seem like a lot, but when your device is just sending small strings of text 1 MB will get you pretty far. In fact, I only used 0.25 MB for both testing _and_ running this project, and I had the GPS streaming for about an hour!
 
