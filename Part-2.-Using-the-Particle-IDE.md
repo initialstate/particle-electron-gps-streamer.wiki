@@ -49,4 +49,4 @@ You'll see a message reminding you to put your device in listening mode. Since i
 
 If you see the message "Flash success!", congratulations! You just flashed your Electron! You should notice a new LED on the board is now blinking.
 
-[Part 2: Connecting to the Particle cloud](Part-2.-Connecting-to-the-Particle-Cloud) - [Part 3: Adding the GPS](Part-3.-Adding-the-GPS)
+[<< Part 2: Connecting to the Particle cloud](Part-2.-Connecting-to-the-Particle-Cloud) - [Part 3: Adding the GPS >>](Part-3.-Adding-the-GPS)
