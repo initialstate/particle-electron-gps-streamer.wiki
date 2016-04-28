@@ -11,6 +11,9 @@ Before we can run this, we need to change a few lines.
 1. Comment out (with a //) line 2: `#include <SoftwareSerial.h>`
 2. Comment out line 8: `static const int RXPin = 4, TXPin = 3;`
 3. Change the baud rate on line 9 from `4800` to `9600`
-4. Change line 20 from `ss.begin(GPSBaud);` to `Serial1.begin(GPSBaud);`
-5. Inside of the smartDelay function on line 86, change `while (ss.available())` to `while (Serial1.available())`
-6. Change line 87 from `gps.encode(ss.read());` to `gps.encode(Serial1.read());`
+4. Comment out line 15: `SoftwareSerial ss(RXPin, TXPin);`
+5. Change line 20 from `ss.begin(GPSBaud);` to `Serial1.begin(GPSBaud);`
+6. Inside of the smartDelay function on line 86, change `while (ss.available())` to `while (Serial1.available())`
+7. Change line 87 from `gps.encode(ss.read());` to `gps.encode(Serial1.read());`
+
+If you'd rather just copy-paste, you can use [editedFullExample.ino](https://github.com/InitialState/particle-electron-gps-streamer/blob/master/editedFullExample.ino).
