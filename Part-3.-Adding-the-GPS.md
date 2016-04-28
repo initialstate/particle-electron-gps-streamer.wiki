@@ -6,4 +6,4 @@ Now for the fun stuff. This is the part where you're going to need that GPS brea
 
 (Shutterstock watermark left on because I hope nobody purchases this)
 
-[Part 2: Using the Particle IDE](Part-2.-Using-the-Particle-IDE) - [Part 3: Circuit Setup](Part-3.-Circuit-Setup)
+[<< Part 2: Using the Particle IDE](Part-2.-Using-the-Particle-IDE) - [Part 3: Circuit Setup >>](Part-3.-Circuit-Setup)
