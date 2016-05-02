@@ -2,7 +2,9 @@ Head over to [Initial State](https://initialstate.com/app). In order to expose t
 
 Click on the +cloud icon at the top of the Bucket Shelf on the left. Name your bucket whatever you'd like to see it as and check the "Configure Endpoint Keys" box to reveal the Bucket Key option. Change the randomly generated Bucket Key to the same one you used in the webhook ("electronstream" if you copied me). _Then click the Create button at the bottom of the shelf._
 
+<p align="center">
 <img width="420" alt="triggersetup1" src="https://cloud.githubusercontent.com/assets/10930201/14947043/3c78ee68-0ff2-11e6-9e7b-5a097fe895da.png">
+</p>
 
 You should see your streaming Particle events start popping up! The tile should automatically know that it's location data and default to a map!
 
