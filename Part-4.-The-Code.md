@@ -6,4 +6,4 @@ You shouldn't need to edit anything in this script unless you want to change the
 
 Save as firmware.bin, put your Electron in listening mode, and run `particle flash --serial firmware.bin` in the terminal.
 
-Head over to [Initial State](https://initialstate.com/app)
+[<< Part 4: Using Particle's Webhooks](Part-4.-Using-Particles-Webhooks) - [Part 4: Your Personal Dashboard >>](Part-4.-Your-Personal-Dashboard)
