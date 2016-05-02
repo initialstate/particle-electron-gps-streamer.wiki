@@ -6,4 +6,6 @@ You shouldn't need to edit anything in this script unless you want to change the
 
 Save as firmware.bin, put your Electron in listening mode, and run `particle flash --serial firmware.bin` in the terminal.
 
+> Note: The TinyGPS library does something weird when there isn't valid location data that made it very difficult to keep it from reporting the coordinates 0.00000,0.00000. Because those coordinates are valid, they mess up the first point on the map in the dashboard. This can be filtered out using the [timeline](http://support.initialstate.com/knowledgebase/articles/716787-tiles-timeline), but if anyone figures out how to keep it from streaming altogether, let me know!
+
 [<< Part 4: Using Particle's Webhooks](Part-4.-Using-Particles-Webhooks) - [Part 4: Your Personal Dashboard >>](Part-4.-Your-Personal-Dashboard)
