@@ -17,3 +17,12 @@ Before we can run this, we need to change a few lines.
 7. Change line 87 from `gps.encode(ss.read());` to `gps.encode(Serial1.read());`
 
 If you'd rather just copy-paste, you can use [editedFullExample.ino](https://github.com/InitialState/particle-electron-gps-streamer/blob/master/editedFullExample.ino).
+
+You will also need a way to read the Serial output of the GPS. You can do this with most IDEs (like the Arduino one). I chose to use Atom, or rather, [Particle's IDE based on Github's Atom project](https://www.particle.io/dev).
+Like I said, doesn't really matter, but if you don't have a way to monitor serial already, just go ahead and download/install Particle Dev.
+
+Now, go to your edited FullExample.ino and click on the folder icon to save the script in the right format for flashing over serial, firmware.bin:
+
+![particlebuildsave](https://cloud.githubusercontent.com/assets/10930201/14945701/1792560e-0fdc-11e6-95dd-36a95657561e.png)
+
+Once you've saved it, move on over to your terminal and type 
