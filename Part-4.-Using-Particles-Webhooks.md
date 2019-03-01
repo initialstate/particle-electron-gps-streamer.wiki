@@ -14,7 +14,7 @@ Click on "Advanced Settings" to reveal more settings.
 
 ![screen shot 2016-04-19 at 11 30 24 am](https://cloud.githubusercontent.com/assets/10930201/14946437/ca4b9886-0fe7-11e6-8f8a-4aa4282bc05d.png)
 
-Move down to the next section and leave "None" checked underneath **Send Custom Data**. This is the part where we structure our data to match the format accepted by the Initial State API. Create a parameter called "key" and set it equal to whatever you want your GPS data to be called (this will be the signal name within Initial State). Since I'm only streaming longitude + latitude, I set it to "Coordinates". Create a second parameter called "value" and set it equal to "{{SPARK_EVENT_VALUE}}". This will pass whatever value is in our webhook call inside of the script to the JSON that the webhook creates.
+Move down to the next section select "JSON" underneath **Send Custom Data**. This is the part where we structure our data to match the format accepted by the Initial State API. Create a parameter called "key" and set it equal to whatever you want your GPS data to be called (this will be the signal name within Initial State). Since I'm only streaming longitude + latitude, I set it to "Coordinates". Create a second parameter called "value" and set it equal to "{{SPARK_EVENT_VALUE}}". This will pass whatever value is in our webhook call inside of the script to the JSON that the webhook creates.
 
 ![screen shot 2016-04-19 at 11 31 26 am](https://cloud.githubusercontent.com/assets/10930201/14946487/919deb14-0fe8-11e6-95e2-be79bdebfa26.png)
 
